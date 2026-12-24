@@ -192,7 +192,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 /* Modern clean look for Links */
-.page__content a:not(.sexy-btn):not(.btn) {
+.page__content a:not(.sexy-btn):not(.btn):not(.ghost-btn) {
   text-decoration: none;
   color: #2563eb;
   border-bottom: 2px solid rgba(37, 99, 235, 0.1);
@@ -240,4 +240,142 @@ h1, h2, h3, h4, h5, h6 {
   border-radius: 4px !important;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04) !important;
   display: inline-block !important;
+}
+
+/* ---------- Homepage: CTA row ---------- */
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1.5rem 0 0.5rem;
+}
+
+.ghost-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  color: #1e293b !important;
+  background: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.12) !important;
+  text-decoration: none !important;
+  transition: all 0.2s ease;
+
+  &:hover {
+    border-color: #2563eb !important;
+    color: #2563eb !important;
+    transform: translateY(-1px);
+  }
+}
+
+/* ---------- Section labels (replace emoji headers) ---------- */
+.page__content h2.section-label {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 2.75rem;
+  padding-bottom: 0.5rem;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #1e293b;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+
+  i {
+    color: #2563eb;
+    font-size: 0.95em;
+  }
+}
+
+/* ---------- Latest writing strip ---------- */
+.latest-list {
+  list-style: none;
+  margin: 1rem 0 0.5rem;
+  padding: 0;
+
+  li {
+    display: flex;
+    align-items: baseline;
+    gap: 1rem;
+    padding: 0.55rem 0;
+    margin: 0;
+    border-bottom: 1px dashed rgba(15, 23, 42, 0.08);
+  }
+}
+
+.latest-date {
+  flex: 0 0 5.5rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: #475569; /* slate-600: passes WCAG AA on white */
+}
+
+.section-more {
+  font-size: 0.9rem;
+  text-align: right;
+}
+
+/* Card footers with a text link + button */
+.sexy-card .card-footer > a:not(.sexy-btn) {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+/* ---------- Sidebar: compact horizontal social icons on desktop ---------- */
+@include breakpoint($large) {
+  .author__urls {
+    display: flex !important;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+
+    li {
+      margin: 0;
+    }
+
+    li.author__meta {
+      flex: 0 0 100%;
+      font-size: 0.85rem;
+      color: #475569;
+      margin-bottom: 0.25rem;
+    }
+
+    li:not(.author__meta) a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 2.1rem;
+      height: 2.1rem;
+      margin: 0;
+      padding: 0;
+      border-radius: 8px;
+      color: #475569;
+      background: rgba(255, 255, 255, 0.7);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      transition: all 0.2s ease;
+
+      &:hover {
+        color: #2563eb;
+        border-color: rgba(37, 99, 235, 0.35);
+        transform: translateY(-1px);
+      }
+
+      i {
+        margin: 0;
+        font-size: 1rem;
+      }
+    }
+
+    .author__url-label {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+    }
+  }
 }
