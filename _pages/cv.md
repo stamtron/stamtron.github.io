@@ -19,7 +19,7 @@ Senior Data Scientist and AI Engineer with a PhD in Applied AI and 3+ years of c
 ## 💼 Experience
 
 ### **March 2025 - Present**
-**Data Scientist** | *Satalia* (Athens, Greece / remote for London)
+**Data Scientist** | *Satalia WPP* (Athens, Greece / remote for London)
 * Designed and deployed LLM-based multi-agent systems using Google ADK, Microsoft AutoGen, LangChain, and MCP for WPP.
 * Designed LLM-as-a-judge paradigms for assessing RAGs and Agentic workflows.
 * Compared RAG and GraphRAG pipelines with custom document parsing.

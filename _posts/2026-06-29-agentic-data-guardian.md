@@ -5,7 +5,7 @@ permalink: /posts/2026/06/agentic-data-guardian/
 tags:
   - AI Agents
   - WPP Research
-  - Satalia
+  - Satalia WPP
   - Data Quality
 ---
 

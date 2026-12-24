@@ -5,7 +5,7 @@ permalink: /posts/2026/05/creative-ai-ranking/
 tags:
   - AI Agents
   - WPP Research
-  - Satalia
+  - Satalia WPP
   - LLM-as-a-judge
 ---
 

@@ -1,14 +1,14 @@
 ---
 permalink: /
 title: "Data Scientist & Applied AI Researcher"
-excerpt: "Data Scientist at Satalia and WPP Research contributor with a PhD in Applied AI, building AI agents, RAG pipelines and production ML systems."
+excerpt: "Data Scientist at Satalia WPP and WPP Research contributor with a PhD in Applied AI, building AI agents, RAG pipelines and production ML systems."
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-I am a Data Scientist at **[Satalia](https://www.satalia.com/)** and a contributor to **[WPP Research](https://research.wpp.com/)**, holding a PhD in Applied AI. I bridge the gap between state-of-the-art academic research and real-world industrial systems, taking machine learning models from concept to production pipelines.
+I am a Data Scientist at **[Satalia WPP](https://www.satalia.com/)** and a contributor to **[WPP Research](https://research.wpp.com/)**, holding a PhD in Applied AI. I bridge the gap between state-of-the-art academic research and real-world industrial systems, taking machine learning models from concept to production pipelines.
 
 My current focus is **autonomous AI agent architectures**, **retrieval pipelines (RAG)**, and reliable machine learning applications.
 
@@ -126,7 +126,7 @@ My current focus is **autonomous AI agent architectures**, **retrieval pipelines
     <div>
       <span class="badge">Optimization</span>
       <h3>Industrial Data Science</h3>
-      <p>Optimization algorithms and predictive models at Satalia. Previously at CMAC, correlating particle microscopy with bulk powder properties for medicine manufacturing.</p>
+      <p>Optimization algorithms and predictive models at Satalia WPP. Previously at CMAC, correlating particle microscopy with bulk powder properties for medicine manufacturing.</p>
     </div>
   </div>
 </div>

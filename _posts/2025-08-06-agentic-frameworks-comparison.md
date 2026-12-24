@@ -5,7 +5,7 @@ permalink: /posts/2025/08/agentic-frameworks-comparison/
 tags:
   - Agentic Frameworks
   - Medium
-  - Satalia
+  - Satalia WPP
   - LLMs
 ---
 
