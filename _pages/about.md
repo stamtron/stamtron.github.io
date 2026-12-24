@@ -112,6 +112,18 @@ My current focus is **autonomous AI agent architectures**, **retrieval pipelines
 
   <div class="sexy-card">
     <div>
+      <span class="badge purple">Retrieval · Vision</span>
+      <h3>Visual Similarity Search</h3>
+      <p>Image embeddings and vector search for finding visually similar content, from pretrained vision encoders to nearest-neighbour retrieval engines.</p>
+    </div>
+    <div class="card-footer">
+      <span></span>
+      <a href="https://github.com/stamtron/aueb-visual-similarity-engine" class="sexy-btn" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> Code</a>
+    </div>
+  </div>
+
+  <div class="sexy-card">
+    <div>
       <span class="badge">Optimization</span>
       <h3>Industrial Data Science</h3>
       <p>Optimization algorithms and predictive models at Satalia. Previously at CMAC, correlating particle microscopy with bulk powder properties for medicine manufacturing.</p>
